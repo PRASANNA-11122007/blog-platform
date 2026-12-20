@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DevBlog | Blog Platform with Comments</title>
+  <meta name="description" content="DevBlog is a full-stack blogging platform built with Flask and MySQL. Register, write posts and join the discussion in the comments.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="#/" class="brand">Dev<span>Blog</span></a>
+      <button id="menu-btn" class="menu-btn" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+      <nav id="nav-links" class="nav-links"></nav>
+    </div>
+  </header>
+
+  <main id="app" class="container" aria-live="polite">
+    <p class="muted center">Loading...</p>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> DevBlog &middot; Built with Flask &amp; MySQL</p>
+  </footer>
+
+  <div id="toast" class="toast" role="status"></div>
+  <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
